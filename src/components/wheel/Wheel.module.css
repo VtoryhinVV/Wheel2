@@ -1,0 +1,129 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+}
+
+.wheel {
+	position: relative;
+	width: 340px;
+	height: 340px;
+	background-image: url('/spiner.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	@media screen and (min-width: 640px) {
+		width: 486px;
+		height: 486px;
+	}
+}
+
+.border {
+	position: relative;
+	width: 350px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	@media screen and (min-width: 640px) {
+		width: 590px;
+	}
+}
+
+.borderImg {
+	position: absolute;
+	z-index: 5;
+}
+
+.bg {
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+}
+
+.label {
+	position: absolute;
+	top: 46%;
+	left: 50%;
+	transform-origin: center left;
+	font-size: 16px;
+	font-weight: bold;
+	letter-spacing: 3.4px;
+	color: #fff;
+	width: 50%;
+	text-align: center;
+	@media screen and (min-width: 640px) {
+		font-size: 32px;
+		padding-left: 56px;
+	}
+}
+
+.spin {
+	animation: spinToWin 4s cubic-bezier(0.33, 1, 0.68, 1) forwards;
+}
+
+@keyframes spinToWin {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(1599deg);
+	}
+}
+
+.spinText {
+	text-shadow: 2px 2px 0 #6a0dad, -2px 2px 0 #6a0dad, 2px -2px 0 #6a0dad,
+		-2px -2px 0 #6a0dad, 2px 0 0 #6a0dad, -2px 0 0 #6a0dad, 0 2px 0 #6a0dad,
+		0 -2px 0 #6a0dad;
+}
+
+.spinButton {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -49%);
+	width: 88px;
+	height: 88px;
+	font-size: 26px;
+	font-weight: 700;
+	letter-spacing: 3.4px;
+	color: #fff;
+	border: none;
+	border-radius: 100%;
+	cursor: pointer;
+	z-index: 6;
+	text-shadow: 1px 1px 0 #6a0dad, -1px 1px 0 #6a0dad, 1px -1px 0 #6a0dad,
+		-1px -1px 0 #6a0dad, 2px 0 0 #6a0dad, -2px 0 0 #6a0dad, 0 2px 0 #6a0dad,
+		0 -2px 0 #6a0dad;
+
+	@media screen and (min-width: 640px) {
+		width: 120px;
+		height: 120px;
+		font-size: 36px;
+	}
+}
+
+.spinButton:disabled {
+	display: none;
+	cursor: not-allowed;
+}
+
+.modal {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.6);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 10;
+}
+
+.modalContent {
+	background: white;
+	padding: 30px;
+	border-radius: 12px;
+	text-align: center;
+}
