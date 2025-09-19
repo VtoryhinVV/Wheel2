@@ -25,6 +25,7 @@
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	overflow: hidden;
 	@media screen and (min-width: 640px) {
 		width: 590px;
 	}
@@ -110,11 +111,10 @@
 
 .modal {
 	position: fixed;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-	background: rgba(0, 0, 0, 0.6);
+	inset: 0;
+	max-width: 100%;
+	overflow-x: hidden;
+	background: #000000b2;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -122,8 +122,47 @@
 }
 
 .modalContent {
-	background: white;
-	padding: 30px;
+	background-color: black;
+	background-image: url('/bgModal.png');
+	background-repeat: no-repeat;
+	background-position: top;
+	background-size: cover;
+	max-width: 522px;
+	padding: 40px;
+	border: 4px solid #fec816;
 	border-radius: 12px;
+	box-shadow: 0px -1px 39.1px 0px #ffcb19;
+	color: #fff;
 	text-align: center;
+	font-weight: 700;
+
+	@media screen and (min-width: 640px) {
+		width: 90%;
+	}
+	img {
+		max-width: 235px;
+		margin: 0 auto 24px;
+	}
+
+	h2 {
+		font-size: 42px;
+		margin-bottom: 24px;
+	}
+	p {
+		margin-bottom: 24px;
+	}
+}
+
+.fps {
+	color: #fec816;
+	font-size: 42px;
+	line-height: 1;
+}
+
+.modalBtn {
+	display: block;
+	width: 100%;
+	padding: 16px 0;
+	background-color: #ff2ea1;
+	border-radius: 67px;
 }

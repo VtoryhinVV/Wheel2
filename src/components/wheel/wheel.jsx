@@ -11,7 +11,7 @@ const prizes = [
 	{ name: 'RESPIN', deg: '293' },
 	{ name: '75 FS', deg: '339' },
 ]
-export default function Wheel() {
+export default function Wheel({ show, setShow }) {
 	const [spinning, setSpinning] = useState(false)
 	const [spun, setSpun] = useState(false)
 	const [showModal, setShowModal] = useState(false)
@@ -27,42 +27,44 @@ export default function Wheel() {
 	}
 
 	return (
-		<div className={styles.container}>
-			<div className={styles.border}>
-				<img src='/border.png' alt='border' className={styles.borderImg} />
-				<div className={`${styles.wheel} ${spinning ? styles.spin : ''}`}>
-					{prizes.map((prize, i) => (
-						<div
-							key={i}
-							className={styles.label}
-							style={{ transform: `rotate(${prize.deg}deg)` }}
+		<>
+			<div className={styles.container}>
+				<div className={styles.border}>
+					<img src='/border.png' alt='border' className={styles.borderImg} />
+					<div className={`${styles.wheel} ${spinning ? styles.spin : ''}`}>
+						{prizes.map((prize, i) => (
+							<div
+								key={i}
+								className={styles.label}
+								style={{ transform: `rotate(${prize.deg}deg)` }}
+							>
+								{prize.name}
+							</div>
+						))}
+						<button
+							className={styles.spinButton}
+							onClick={handleSpin}
+							disabled={spun}
 						>
-							{prize.name}
-						</div>
-					))}
-					<button
-						className={styles.spinButton}
-						onClick={handleSpin}
-						disabled={spun}
-					>
-						SPIN
-					</button>
+							SPIN
+						</button>
+					</div>
 				</div>
 			</div>
-
 			{showModal && (
 				<div className={styles.modal}>
 					<div className={styles.modalContent}>
-						<h2>🎉 Поздравляем!</h2>
+						<h2>Congrats!</h2>
+						<img src='/modal.png' alt='trophy' />
 						<p>
-							Ваш выигрыш: <b>555 FS</b>
+							YOU WON <br /> <span className={styles.fps}>555 FPS</span>
 						</p>
-						<a href='https://example.com'>
-							<button>Забрать приз</button>
+						<a href='https://example.com' className={styles.modalBtn}>
+							Grab It Now
 						</a>
 					</div>
 				</div>
 			)}
-		</div>
+		</>
 	)
 }
