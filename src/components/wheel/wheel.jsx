@@ -11,7 +11,7 @@ const prizes = [
 	{ name: 'RESPIN', deg: '293' },
 	{ name: '75 FS', deg: '339' },
 ]
-export default function Wheel({ show, setShow }) {
+export default function Wheel() {
 	const [spinning, setSpinning] = useState(false)
 	const [spun, setSpun] = useState(false)
 	const [showModal, setShowModal] = useState(false)
