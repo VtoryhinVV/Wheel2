@@ -3,7 +3,7 @@
 	flex-direction: column;
 	align-items: center;
 	text-align: center;
-	padding: 60px 0 165px;
+	padding-top: 60px;
 	background-image: url('/bg1.jpg');
 	background-size: cover;
 	background-position: center;
@@ -11,7 +11,7 @@
 	position: relative;
 
 	@media screen and (min-width: 1328px) {
-		padding-bottom: 140px;
+		padding-bottom: 60px;
 	}
 }
 
@@ -24,10 +24,11 @@
 .title {
 	font-size: 32px;
 	font-weight: 700;
-	color: #e0d7e0;
+	color: #f8f542;
 	line-height: 1;
-	text-shadow: -2px -2px 0 #5a1ea1, 2px -2px 0 #5a1ea1, -2px 2px 0 #5a1ea1,
-		2px 2px 0 #5a1ea1;
+
+	text-shadow: -2px -2px 0 #94600c, 2px -2px 0 #94600c, -2px 2px 0 #94600c,
+		2px 2px 0 #94600c;
 	margin-bottom: 32px;
 	@media screen and (min-width: 432px) {
 		font-size: 38px;
@@ -35,67 +36,35 @@
 	@media screen and (min-width: 640px) {
 		margin-bottom: 74px;
 		font-size: 58px;
-		text-shadow: -4px -5px 0 #5a1ea1, 4px -5px 0 #5a1ea1, -4px 5px 0 #5a1ea1,
-			4px 5px 0 #5a1ea1;
+		text-shadow: 2px 2px 0 #8b5e00, -2px 2px 0 #8b5e00, 2px -2px 0 #8b5e00,
+			-2px -2px 0 #8b5e00;
 	}
 }
 
-.pink {
-	color: #e43da6;
-}
-
-.yellow {
-	color: #fdd44f;
-}
-
-.genie {
+.chiken {
 	position: absolute;
-	bottom: 0;
-	left: 0;
-
-	height: auto;
-	z-index: 5;
-	width: 174px;
-	@media screen and (min-width: 540px) {
-		width: 250px;
-	}
-	@media screen and (min-width: 768px) {
-		width: 314px;
-	}
-	@media screen and (min-width: 980px) {
-		width: 396px;
-	}
-	@media screen and (min-width: 1328px) {
-		width: 513px;
-	}
-
-	@media screen and (min-width: 1550px) {
-		width: 613px;
-	}
-}
-
-.treasure {
-	position: absolute;
+	width: 30%;
 	bottom: 0;
 	right: 0;
 
 	height: auto;
 	z-index: 5;
-	width: 205px;
+	width: 244px;
 	@media screen and (min-width: 540px) {
-		width: 250px;
+		width: 290px;
+	}
+	@media screen and (min-width: 640px) {
+		bottom: 64px;
+		width: 316px;
 	}
 	@media screen and (min-width: 768px) {
-		width: 314px;
+		width: 45%;
 	}
 	@media screen and (min-width: 980px) {
-		width: 365px;
-	}
-	@media screen and (min-width: 1328px) {
-		width: 546px;
+		width: 45%;
 	}
 
 	@media screen and (min-width: 1550px) {
-		width: 646px;
+		max-width: 708px;
 	}
 }

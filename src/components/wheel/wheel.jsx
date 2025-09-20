@@ -2,14 +2,14 @@ import { useState } from 'react'
 import styles from './Wheel.module.css'
 
 const prizes = [
-	{ name: '90%', deg: '23' },
-	{ name: '111 FS', deg: '68' },
-	{ name: '555 FS', deg: '112' },
-	{ name: 'RESPIN', deg: '157' },
-	{ name: '200%', deg: '204' },
-	{ name: '25 FS', deg: '249' },
-	{ name: 'RESPIN', deg: '293' },
-	{ name: '75 FS', deg: '339' },
+	{ name: '90%', deg: '44' },
+	{ name: '111 FS', deg: '91' },
+	{ name: '555 FS', deg: '136' },
+	{ name: 'RESPIN', deg: '180' },
+	{ name: '200%', deg: '225' },
+	{ name: '25 FS', deg: '271' },
+	{ name: 'RESPIN', deg: '317' },
+	{ name: '75 FS', deg: '0' },
 ]
 export default function Wheel() {
 	const [spinning, setSpinning] = useState(false)
@@ -30,7 +30,7 @@ export default function Wheel() {
 		<>
 			<div className={styles.container}>
 				<div className={styles.border}>
-					<img src='/border.png' alt='border' className={styles.borderImg} />
+					<img src='/select.png' alt='pointer' className={styles.select} />
 					<div className={`${styles.wheel} ${spinning ? styles.spin : ''}`}>
 						{prizes.map((prize, i) => (
 							<div
@@ -41,14 +41,15 @@ export default function Wheel() {
 								{prize.name}
 							</div>
 						))}
-						<button
-							className={styles.spinButton}
-							onClick={handleSpin}
-							disabled={spun}
-						>
-							SPIN
-						</button>
 					</div>
+					<button
+						className={styles.spinButton}
+						onClick={handleSpin}
+						disabled={spun}
+					>
+						SPIN
+					</button>
+					<img src='/foot.png' alt='foot' className={styles.foot} />
 				</div>
 			</div>
 			{showModal && (

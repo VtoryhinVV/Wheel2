@@ -6,18 +6,16 @@ export default function Hero() {
 			<div className='container'>
 				<img src='/Logo.svg' alt='Logo' className={styles.logo} />
 				<h1 className={styles.title}>
-					<span className={styles.pink}>SPIN</span> THE LUCKY WHEEL <br /> TO
-					GET THE <span className={styles.yellow}>BONUSES</span>
+					SPIN THE LUCKY WHEEL <br /> TO GET THE BONUSES
 				</h1>
 				<Wheel />
 			</div>
 
 			<picture>
-				<source srcSet='/genie.png' media='(min-width: 768px)' />
+				<source srcSet='/chiken.png' media='(min-width: 768px)' />
 
-				<img src='/geniemini.png' alt='genie' className={styles.genie} />
+				<img src='/chikenMob.png' alt='chiken' className={styles.chiken} />
 			</picture>
-			<img src='/treasure.png' alt='treasure' className={styles.treasure} />
 		</section>
 	)
 }

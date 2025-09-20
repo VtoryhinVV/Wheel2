@@ -9,14 +9,14 @@
 	position: relative;
 	width: 340px;
 	height: 340px;
-	aspect-ratio: 1 / 1;
 	background-image: url('/spiner.png');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
+	z-index: 2;
 	@media screen and (min-width: 640px) {
-		width: 486px;
-		height: 486px;
+		width: 460px;
+		height: 450px;
 	}
 }
 
@@ -24,12 +24,24 @@
 	position: relative;
 	width: 350px;
 	display: flex;
+	flex-direction: column;
 	justify-content: center;
 	align-items: center;
 	overflow: hidden;
 	@media screen and (min-width: 640px) {
 		width: 590px;
 		overflow: visible;
+	}
+}
+.foot {
+	position: relative;
+	margin-top: -20px;
+	z-index: 1;
+	width: 209px;
+	margin-bottom: -24px;
+	@media screen and (min-width: 640px) {
+		width: 281px;
+		margin-bottom: 0;
 	}
 }
 
@@ -46,10 +58,11 @@
 
 .label {
 	position: absolute;
-	top: 46%;
+	top: 45%;
 	left: 50%;
 	transform-origin: center left;
-	font-size: 16px;
+	padding-left: 46px;
+	font-size: 24px;
 	font-weight: bold;
 	letter-spacing: 3.4px;
 	color: #fff;
@@ -58,6 +71,17 @@
 	@media screen and (min-width: 640px) {
 		font-size: 32px;
 		padding-left: 56px;
+	}
+}
+
+.select {
+	position: absolute;
+	top: 0px;
+	width: 50px;
+	z-index: 5;
+	@media screen and (min-width: 640px) {
+		width: 70px;
+		top: 0px;
 	}
 }
 
@@ -70,7 +94,7 @@
 		transform: rotate(0deg);
 	}
 	100% {
-		transform: rotate(1599deg);
+		transform: rotate(1575deg);
 	}
 }
 
@@ -82,12 +106,14 @@
 
 .spinButton {
 	position: absolute;
-	top: 50%;
+	top: 34%;
 	left: 50%;
 	transform: translate(-50%, -49%);
 	width: 88px;
 	height: 88px;
-	font-size: 26px;
+	background-image: url('/btnMob.png');
+
+	font-size: 22px;
 	font-weight: 700;
 	letter-spacing: 3.4px;
 	color: #fff;
@@ -102,7 +128,9 @@
 	@media screen and (min-width: 640px) {
 		width: 120px;
 		height: 120px;
-		font-size: 36px;
+		font-size: 28px;
+		background-image: url('/btn.png');
+		top: 32%;
 	}
 }
 
@@ -124,16 +152,12 @@
 }
 
 .modalContent {
-	background-color: black;
-	background-image: url('/bgModal.png');
-	background-repeat: no-repeat;
-	background-position: top;
-	background-size: cover;
+	background-color: #1b3927;
 	max-width: 522px;
 	padding: 40px;
-	border: 4px solid #fec816;
+	border: 4px solid #27ae60;
 	border-radius: 12px;
-	box-shadow: 0px -1px 39.1px 0px #ffcb19;
+	box-shadow: 0px -1px 39.1px 0px #61971a;
 	color: #fff;
 	text-align: center;
 	font-weight: 700;
@@ -163,8 +187,9 @@
 
 .modalBtn {
 	display: block;
+	color: #1b3927;
 	width: 100%;
 	padding: 16px 0;
-	background-color: #ff2ea1;
+	background-color: White;
 	border-radius: 67px;
 }
